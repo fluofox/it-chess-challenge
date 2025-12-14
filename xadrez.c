@@ -7,9 +7,24 @@
 int main() {
   // Representação do número de casas a serem percorridas por cada peça.
   const int 
-    bishop = 5, // Bispo
-    rook = 5,   // Torre
-    queen = 8;  // Rainha
+    bishop = 5,     // Bispo
+    rook = 5,       // Torre
+    queen = 8,      // Rainha
+    knight = 1 * 3; // Cavalo
+  
+  // Movimentação da peça Cavalo - 1 movimento baixo - esquerda
+  printf("Peça: Cavalo\n");
+  for (int i = 0; i < knight; i++) {
+    while(i < knight) {
+      printf(i == 0 ? "Casa 1 - Início\n" : "Casa %i\n", i + 1);
+      i++;
+      printf("Movimento %i: ", i);
+      printf(i == knight ? "Esquerda\n" : "Baixo\n", i);
+    }
+    printf("Casa %i - Final\n", knight + 1);
+  }
+
+  printf("\n---\n\n");
 
   // Movimentação da peça Bispo - 5 casas para a diagonal cima e direita
   printf("Peça: Bispo\n");
