@@ -5,28 +5,39 @@
 // O objetivo é utilizar estruturas de repetição e funções para determinar os limites de movimentação dentro do jogo.
 
 int main() {
-    // Nível Novato - Movimentação das Peças
-    // Sugestão: Declare variáveis constantes para representar o número de casas que cada peça pode se mover.
+  // Representação do número de casas a serem percorridas por cada peça.
+  const int 
+    bishop = 5, // Bispo
+    rook = 5,   // Torre
+    queen = 8;  // Rainha
 
-    // Implementação de Movimentação do Bispo
-    // Sugestão: Utilize uma estrutura de repetição para simular a movimentação do Bispo em diagonal.
+  // Movimentação da peça Bispo - 5 casas para a diagonal cima e direita
+  printf("Peça: Bispo\n");
+  for (int i = 0; i < bishop; i++) {
+    printf(i == 0 ? "Casa 1 - Início\n" : "Casa %i\n", i + 1);
+    printf("Movimento %i: Cima, Direita\n", i + 1);
+  }
+  printf("Casa %i - Final\n", bishop + 1);
+  
+  printf("\n---\n\n");
+  
+  // Movimentação da peça Torre - 5 casas para a direita
+  printf("Peça: Torre\n");
+  for (int i = 0; i < rook; i++) {
+    printf(i == 0 ? "Casa 1 - Início\n" : "Casa %i\n", i + 1);
+    printf("Movimento %i: Direita\n", i + 1);
+  }
+  printf("Casa %i - Final\n", rook + 1);
+  
+  printf("\n---\n\n");
+  
+  // Movimentação da peça Rainha - 8 casas para a esquerda
+  printf("Peça: Rainha\n");
+  for (int i = 0; i < queen; i++) {
+    printf(i == 0 ? "Casa 1 - Início\n" : "Casa %i\n", i + 1);
+    printf("Movimento %i: Esquerda\n", i + 1);
+  }
+  printf("Casa %i - Final\n", queen + 1);
 
-    // Implementação de Movimentação da Torre
-    // Sugestão: Utilize uma estrutura de repetição para simular a movimentação da Torre para a direita.
-
-    // Implementação de Movimentação da Rainha
-    // Sugestão: Utilize uma estrutura de repetição para simular a movimentação da Rainha para a esquerda.
-
-    // Nível Aventureiro - Movimentação do Cavalo
-    // Sugestão: Utilize loops aninhados para simular a movimentação do Cavalo em L.
-    // Um loop pode representar a movimentação horizontal e outro vertical.
-
-    // Nível Mestre - Funções Recursivas e Loops Aninhados
-    // Sugestão: Substitua as movimentações das peças por funções recursivas.
-    // Exemplo: Crie uma função recursiva para o movimento do Bispo.
-
-    // Sugestão: Implemente a movimentação do Cavalo utilizando loops com variáveis múltiplas e condições avançadas.
-    // Inclua o uso de continue e break dentro dos loops.
-
-    return 0;
+  return 0;
 }
