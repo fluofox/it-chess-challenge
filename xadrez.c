@@ -15,7 +15,7 @@ int main() {
   printf("Peça: Bispo\n");
   for (int i = 0; i < bishop; i++) {
     printf(i == 0 ? "Casa 1 - Início\n" : "Casa %i\n", i + 1);
-    printf("Movimento %i: Cima, Direita\n", i + 1);
+    printf("Movimento %i: ↗️\n", i + 1);
   }
   printf("Casa %i - Final\n", bishop + 1);
   
@@ -25,7 +25,7 @@ int main() {
   printf("Peça: Torre\n");
   for (int i = 0; i < rook; i++) {
     printf(i == 0 ? "Casa 1 - Início\n" : "Casa %i\n", i + 1);
-    printf("Movimento %i: Direita\n", i + 1);
+    printf("Movimento %i: ➡️\n", i + 1);
   }
   printf("Casa %i - Final\n", rook + 1);
   
@@ -35,7 +35,7 @@ int main() {
   printf("Peça: Rainha\n");
   for (int i = 0; i < queen; i++) {
     printf(i == 0 ? "Casa 1 - Início\n" : "Casa %i\n", i + 1);
-    printf("Movimento %i: Esquerda\n", i + 1);
+    printf("Movimento %i: ⬅️\n", i + 1);
   }
   printf("Casa %i - Final\n", queen + 1);
 
